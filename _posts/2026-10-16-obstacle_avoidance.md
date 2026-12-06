@@ -1,7 +1,10 @@
 ---
 title: "Práctica 3: Local navigation with VFF"
 date: 2026-10-16 01:00:00 +0200
-tags: [navegación local, vff, python]
+image:
+  path: /assets/img/portada_vff.png
+  alt: Coche en la simulación
+tags: [local_navigation, vff, python]
 description: "Fórmula 1 que esquiva obstáculos y alcanza subobjetivos con VFF"
 pin: false
 math: true
