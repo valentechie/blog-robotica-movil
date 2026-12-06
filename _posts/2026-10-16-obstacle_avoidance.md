@@ -65,7 +65,6 @@ $$
 con $$ \Delta x = x_{obj} - x_c $$ y $$ \Delta y = y_{obj} - y_c $$. Si $$ y_{rel} $$ sale positivo, el subobjetivo está a la izquierda del coche.
 
 > Las dos fuerzas tienen que estar en los **mismos ejes** para poder sumarlas. Por eso este paso es necesario.
-{: .prompt-info }
 
 ### Fuerza atractiva
 Es el vector que va del coche al subobjetivo, multiplicado por una ganancia $$ \alpha $$:
@@ -86,7 +85,6 @@ $$
 Solo cuento las lecturas a menos de **4 m** y descarto las que no son válidas.
 
 > Los obstáculos lejanos no afectan a la maniobra y solo meterían ruido en la fuerza.
-{: .prompt-info }
 
 ### Fuerza resultante y control
 En clase la resultante es la suma ponderada $$ \alpha \vec{F}_{atr} + \beta \vec{F}_{rep} $$. En mi código $$ \alpha $$ y $$ \beta $$ ya van dentro de cada fuerza, pero no uso la suma completa: un coche no puede moverse de lado y tiene que avanzar siempre. Por eso la componente de avance la dejo fija y solo sumo las componentes laterales:
