@@ -62,6 +62,6 @@ Esperando -> Navegando (bucle)
 
 ## Resultados
 
-{% include embed/youtube.html id='' %}
+{% include embed/youtube.html id='VpH8YSlN1Ew' %}
 
 Esta práctica corresponde al ejercicio [Global Navigation using TeleTaxi](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/global_navigation/) de Robotics Academy.
