@@ -1,9 +1,12 @@
 ---
 title: "Práctica 4: Navegación global con algoritmo GPP"
 date: 2026-10-29 01:00:00 +0200
+image:
+  path: /assets/img/portada_teletaxi.png
+  alt: Mapa de la ciudad y campo de Gradient Path Planning
 tags: [global_navigation, gpp, planning]
 description: "Coche autónomo que planifica su ruta por la ciudad con Gradient Path Planning"
-pin: true
+pin: false
 math: true
 ---
 
@@ -58,7 +61,16 @@ Para ello dentro del bucle, le agrego una nueva constante que sería la distanci
 Para ello le agrego un condicional de **navegando**, donde primero lee el dato de la posición actual, luego calculo la distancia y aplicando **navegacion local** vista en la practica 3 hago que se mueva.
 
 ### Estados
-Esperando -> Navegando (bucle)
+El programa sigue una máquina de estados:
+ 
+| Estado | Qué hace | Pasa a... |
+|:-------|:---------|:----------|
+| ESPERANDO | Coche parado | PLANIFICANDO, con un clic en una calle |
+| PLANIFICANDO | Calcula la onda y la suma a la penalización | NAVEGANDO |
+| NAVEGANDO | Bucle reactivo | ESPERANDO, a menos de 3 m del destino |
+ 
+Si se hace clic en otra calle mientras navega, vuelvo a planificar y el taxi cambia de destino sobre la marcha. Si se hace clic en un edificio, lo ignoro y aviso, la onda no podría salir de ahí, y el viaje en curso sigue igual.
+
 
 ## Resultados
 
