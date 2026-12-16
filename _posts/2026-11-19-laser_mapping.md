@@ -51,5 +51,7 @@ $$
 ## Vídeo final
  
 % include embed/youtube.html id='' %
+
+> El vídeo se corta antes de que termine la exploración, porque buscar las últimas fronteras tarda mucho. Para entonces el robot ya ha recorrido casi toda la nave.
  
 Esta práctica corresponde al ejercicio [Laser Mapping](https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/laser_mapping) de Robotics Academy.
