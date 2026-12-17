@@ -50,7 +50,7 @@ $$
 
 ## Vídeo final
  
-% include embed/youtube.html id='cURVKwZfOu8' %
+{% include embed/youtube.html id='cURVKwZfOu8' %}
 
 > El vídeo se corta antes de que termine la exploración, porque buscar las últimas fronteras tarda mucho. Para entonces el robot ya ha recorrido casi toda la nave.
  
