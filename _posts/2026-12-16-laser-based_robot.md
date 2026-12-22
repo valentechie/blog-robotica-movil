@@ -1,9 +1,9 @@
 ---
 title: "Práctica 6: Robot que se construye un mapa en un almacen industrial"
 date: 2026-12-16 01:00:00 +0200
-# image:
-#   path: /assets/img/portada_amcl.png
-#   alt: Nube de partículas sobre el mapa de la casa
+image:
+  path: /assets/img/portada_amcl.png
+  alt: Nube de partículas sobre el mapa de la casa
 tags: [laser, localization, montecarlo, amcl]
 description: "Robot que averigua en qué punto de una casa está usando su láser, su odometría y un filtro de partículas"
 pin: false
@@ -94,11 +94,11 @@ Por eso, si la mejor partícula tiene $$ p < 0{,}2 $$ durante **8 actualizacione
 ### Movimiento del robot
 El robot tiene que moverse para ver zonas distintas, porque desde un solo punto muchas habitaciones se parecen. Uso un *bump and go* con el láser: avanza y, si tiene algo a menos de 45 cm por delante, gira hacia un lado al azar.
 
-![Nube de partículas](/assets/img/particulas.png)
+![Nube de partículas](/assets/img/p6_localizado.png)
 _Izquierda: al empezar, repartidas por toda la casa. Derecha: ya localizado, juntas alrededor del robot._
  
 ## Vídeo final
- 
+
 {% include embed/youtube.html id='' %}
  
 Esta práctica corresponde al ejercicio [Montecarlo Laser Localization](https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/montecarlo_laser_loc/) de Robotics Academy.
